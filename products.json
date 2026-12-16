@@ -1,0 +1,18 @@
+
+{
+    "laptop": {
+        "price": 45000,
+        "currency": "INR",
+        "stock": "Available"
+    },
+    "headphones": {
+        "price": 1500,
+        "currency": "INR",
+        "stock": "Available"
+    },
+    "keyboard": {
+        "price": 800,
+        "currency": "INR",
+        "stock": "Out of stock"
+    }
+}
